@@ -96,7 +96,7 @@ export default function Navbar() {
           </IconButton>
         </Stack>
 
-        {/* Dropdown Menu */}
+        {/* Dropdown  */}
         <Menu
           anchorEl={anchorEl}
           id="account-menu"

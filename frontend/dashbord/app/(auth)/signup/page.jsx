@@ -119,7 +119,6 @@ const Signup = () => {
           </Box>
         </Box>
 
-        {/* RIGHT BOX */}
         <Box
           sx={{
             flex: 1,

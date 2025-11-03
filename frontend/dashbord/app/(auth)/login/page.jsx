@@ -62,7 +62,8 @@ console.log(data);
         setMessage("Login successful! Redirecting...");
 localStorage.setItem("accessToken", data.accessToken);
   localStorage.setItem("refreshToken", data.refreshToken);
-  localStorage.setItem("user", JSON.stringify(data.user));         setTimeout(() => router.push("/dashboard"), 1500);
+  localStorage.setItem("user", JSON.stringify(data.user));         
+  setTimeout(() => router.push("/dashboard"), 1500);
       } else {
         setIsSuccess(false);
         setMessage(data.message || "Invalid email or password.");
@@ -226,7 +227,6 @@ localStorage.setItem("accessToken", data.accessToken);
                 }}
               />
 
-              {/* Button */}
               <Button
                 fullWidth
                 type="submit"
